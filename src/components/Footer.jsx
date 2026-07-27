@@ -16,7 +16,6 @@ function Footer() {
           <a
             href="https://github.com/divya-123-cloud"
             target="_blank"
-            rel="noopener noreferrer"
             className="hover:text-cyan-400 duration-300"
           >
             GitHub
@@ -25,7 +24,6 @@ function Footer() {
           <a
             href="https://linkedin.com/in/divya-rane-9872b3237"
             target="_blank"
-            rel="noopener noreferrer"
             className="hover:text-cyan-400 duration-300"
           >
             LinkedIn

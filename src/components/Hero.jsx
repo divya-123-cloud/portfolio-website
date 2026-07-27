@@ -35,7 +35,7 @@ function Hero() {
             </a>
 
             <a
-              href="/resume.pdf"
+              href="Divya-S-Rane-Resume.pdf"
               target="_blank"
               className="border border-cyan-500 text-cyan-400 hover:bg-cyan-500 hover:text-white px-6 py-3 rounded-xl font-semibold transition"
             >
